@@ -22,11 +22,6 @@ A modern, interactive Kanban Board built with **React** and **DnD Kit**, designe
 
 ---
 
-## 📸 Preview
-
-_Add your project screenshot or GIF here_
-
----
 
 ## 🧠 What I Learned
 
